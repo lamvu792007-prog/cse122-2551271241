@@ -1,0 +1,179 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: #f3f5f8;
+    background-image: url('../images/Nen.gif');
+    background-repeat: repeat;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #222222;
+}
+
+.khung-bai {
+    width: 100%;
+    max-width: 420px;
+    background-color: rgba(255, 255, 255, 0.94);
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    padding: 24px;
+    text-align: center;
+}
+
+.to-lich {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #ffffff;
+    padding: 20px 16px 22px;
+    text-align: center;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.to-lich .nam {
+    color: #C62828;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 4px;
+}
+
+.to-lich .thang {
+    color: #1565C0;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.to-lich .ngay {
+    color: #C62828;
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.1;
+    margin: 6px 0 8px;
+}
+
+.to-lich .thu {
+    color: #1565C0;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.chao {
+    color: #C62828;
+    font-size: 17px;
+    font-style: italic;
+    margin: 16px 0;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+#form-lich {
+    border: 2px solid #1565C0;
+    border-radius: 8px;
+    padding: 14px 12px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+}
+
+.nhom-nhap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    flex: 1;
+    min-width: 0;
+}
+
+.nhom-nhap label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #222222;
+}
+
+.nhom-nhap input {
+    width: 100%;
+    height: 36px;
+    padding: 4px 6px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 15px;
+    color: #222222;
+    background-color: #ffffff;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nhom-nhap input:focus {
+    outline: none;
+    border-color: #1565C0;
+    box-shadow: 0 0 0 2px rgba(21, 101, 192, 0.18);
+}
+
+.nhom-nhap input.loi-nhap {
+    border-color: #C62828;
+    box-shadow: 0 0 0 2px rgba(198, 40, 40, 0.15);
+}
+
+.nut-in-lich {
+    min-width: 66px;
+    height: 54px;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: #546E7A;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.25;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.nut-in-lich:hover {
+    background-color: #455A64;
+}
+
+.nut-in-lich:active {
+    transform: translateY(1px);
+}
+
+.thong-bao-loi {
+    min-height: 20px;
+    margin-top: 10px;
+    font-size: 13px;
+    color: #C62828;
+    font-weight: 500;
+}
+
+.thong-bao-loi:empty {
+    display: none;
+}
+
+@media (max-width: 400px) {
+    .khung-bai {
+        padding: 16px;
+    }
+
+    #form-lich {
+        flex-wrap: wrap;
+    }
+
+    .nut-in-lich {
+        width: 100%;
+        height: 40px;
+    }
+
+    .nut-in-lich br {
+        display: none;
+    }
+}
