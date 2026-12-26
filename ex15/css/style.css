@@ -1,0 +1,123 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.khung-ngoai {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.may-tinh {
+    width: 320px;
+    max-width: 100%;
+    background-color: #111827;
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.man-hinh {
+    background-color: #022c22;
+    color: #4ade80;
+    font-family: "Courier New", monospace;
+    text-align: right;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    min-height: 92px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.45);
+}
+
+.phep-tinh {
+    font-size: 15px;
+    min-height: 22px;
+    color: #86efac;
+    opacity: 0.9;
+    white-space: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.phep-tinh::-webkit-scrollbar,
+.ket-qua::-webkit-scrollbar {
+    display: none;
+}
+
+.ket-qua {
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.2;
+    white-space: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.luoi-phim {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 9px;
+}
+
+.phim {
+    height: 54px;
+    border: none;
+    border-radius: 10px;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    user-select: none;
+    transition: filter 0.15s ease, transform 0.08s ease;
+}
+
+.phim:hover {
+    filter: brightness(1.12);
+}
+
+.phim:active {
+    transform: scale(0.96);
+    filter: brightness(0.95);
+}
+
+.phim:focus-visible {
+    outline: 2px solid #4ade80;
+    outline-offset: 2px;
+}
+
+.so {
+    background-color: #25313f;
+}
+
+.op {
+    background-color: #0d6efd;
+}
+
+.bang {
+    background-color: #16a34a;
+}
+
+.xoa {
+    background-color: #dc2626;
+}
+
+.rong {
+    grid-column: span 2;
+}
